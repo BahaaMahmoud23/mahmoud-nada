@@ -12,7 +12,7 @@ import {
 
 const eventDate = new Date("2026-06-28T21:00:00+03:00").getTime();
 const mapUrl =
-  "https://www.google.com/maps/search/?api=1&query=29.317423286136254,30.864182700089863";
+  "https://www.google.com/maps/place/100+Photo+Location/@29.3174793,30.8638429,858m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1459794061ead4e7:0xb01baec8289a4a09!8m2!3d29.3174793!4d30.8638429!16s%2Fg%2F11sm8xkgyk?entry=ttu&g_ep=EgoyMDI2MDYxNi4wIKXMDSoASAFQAw%3D%3D";
 
 const reveal: Variants = {
   hidden: { opacity: 0, filter: "blur(10px)", transform: "translateY(18px)" },
@@ -367,7 +367,7 @@ export default function InvitationExperience() {
           <div className="mt-7 overflow-hidden rounded-[0.8rem] border border-soft-border bg-parchment-light shadow-soft">
             <iframe
               title="خريطة 100 Photo Location"
-              src="https://maps.google.com/maps?q=29.317423286136254,30.864182700089863&z=16&output=embed"
+              src="https://maps.google.com/maps?q=100%20Photo%20Location%4029.3174793,30.8638429&z=16&output=embed"
               className="h-[320px] w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
