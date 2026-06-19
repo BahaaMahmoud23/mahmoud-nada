@@ -1,0 +1,38 @@
+[    9048ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[   14697ms] [LOG] [Fast Refresh] done in 5650ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[   17981ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/css/app/layout.css?v=1781866477442:0
+[   18361ms] Event
+[   18352ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:3000/:0
+[   18947ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(pages-dir-browser)/./node_modules/react-dom/cjs/react-dom-client.development.js:28004
+[   19409ms] TypeError: __webpack_modules__[moduleId] is not a function
+    at Object.__webpack_require__ [as require] (file://B:\Edducation\invatation\.next\server\webpack-runtime.js:25:42)
+    at Object.require (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:39:28568)
+    at globalThis.__next_require__ (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:39:29391)
+    at requireModule (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:318257)
+    at initializeModuleChunk (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:347653)
+    at getOutlinedModel (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:357412)
+    at <unknown> (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:365365)
+    at ResponseInstance._fromJSON (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:365456)
+    at JSON.parse (<anonymous>)
+    at initializeModelChunk (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:347044)
+    at resolveModelChunk (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:345332)
+    at processFullStringRow (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:384476)
+    at <unknown> (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:386879)
+    at processBinaryChunk (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:386951)
+    at progress (file://B:\Edducation\invatation\node_modules\next\dist\compiled\next-server\app-page.runtime.dev.js:2:388479)
+[   19330ms] [LOG] [HMR] connected @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/websocket.js:45
+[   49461ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/websocket.js:88
+[   52554ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/_next/webpack-hmr' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/websocket.js:88
+[   57083ms] [LOG] [HMR] connected @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/websocket.js:45
+[   57129ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/webpack/95f994dff8c1d2fb.webpack.hot-update.json:0
+[   57130ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/hot-reloader-pages.js:347
+[   57975ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/hot-reloader-pages.js:206
+[   60531ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/webpack/95f994dff8c1d2fb.webpack.hot-update.json:0
+[   60532ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///(pages-dir-browser)/./node_modules/next/dist/client/dev/hot-reloader/pages/hot-reloader-pages.js:347
+[   62230ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25630
+[   92500ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[  101718ms] [LOG] [Fast Refresh] done in 9219ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[  146652ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/hot-reloader/app/hot-reloader-app.js:196
+[  149526ms] [LOG] [Fast Refresh] done in 2874ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/dev/report-hmr-latency.js:13
+[  151870ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:3000/_next/static/css/app/layout.css?v=1781866611438:0
+[  151912ms] Event

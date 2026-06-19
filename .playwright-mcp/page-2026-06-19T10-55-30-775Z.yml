@@ -1,0 +1,90 @@
+- main [ref=e2]:
+  - region "دعوة كتب كتاب محمود وندي" [ref=e3]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e14]: محمود وندي
+        - button "افتح الدعوة" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: M & N
+      - paragraph [ref=e17]: اضغط على الختم لفتح الدعوة
+    - generic [ref=e18]:
+      - paragraph [ref=e19]: بسم الله الرحمن الرحيم
+      - paragraph [ref=e20]: محمود
+      - paragraph [ref=e21]: و
+      - paragraph [ref=e22]: ندي
+      - paragraph [ref=e23]: يتشرفان بدعوتكم لحضور
+      - paragraph [ref=e24]: كتب كتابهما
+      - paragraph [ref=e25]: 28 . 06 . 2026
+      - paragraph [ref=e26]: الساعة التاسعة مساءً
+  - generic [ref=e27]:
+    - generic [ref=e29]:
+      - paragraph [ref=e30]: بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ
+      - paragraph [ref=e31]: ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾
+      - paragraph [ref=e33]:
+        - text: بكل الحب والسرور
+        - text: نتشرف بدعوتكم لمشاركتنا أجمل لحظاتنا
+        - text: وحضور كتب كتاب
+      - paragraph [ref=e34]:
+        - text: محمود
+        - text: و
+        - text: ندي
+      - paragraph [ref=e35]:
+        - text: وذلك يوم الأحد
+        - text: 28 يونيو 2026
+        - text: في تمام الساعة التاسعة مساءً
+        - text: بقاعة
+        - text: 100 Photo Location
+      - paragraph [ref=e36]:
+        - text: حضوركم يسعدنا
+        - text: ويزيد فرحتنا بهجة
+    - generic [ref=e37]:
+      - heading "تفاصيل كتب الكتاب" [level=2] [ref=e38]
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - img [ref=e42]
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: اليوم والتاريخ
+            - paragraph [ref=e46]: الأحد 28 يونيو 2026
+        - generic [ref=e47]:
+          - img [ref=e49]
+          - generic [ref=e52]:
+            - paragraph [ref=e53]: الموعد
+            - paragraph [ref=e54]: الساعة التاسعة مساءً
+        - generic [ref=e55]:
+          - img [ref=e57]
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: المكان
+            - paragraph [ref=e62]: 100 Photo Location
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - paragraph [ref=e65]: باقي على الموعد
+        - heading "عد تنازلي للفرحة" [level=2] [ref=e66]
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: "00"
+          - paragraph [ref=e70]: يوم
+        - generic [ref=e71]:
+          - paragraph [ref=e72]: "00"
+          - paragraph [ref=e73]: ساعة
+        - generic [ref=e74]:
+          - paragraph [ref=e75]: "00"
+          - paragraph [ref=e76]: دقيقة
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: "00"
+          - paragraph [ref=e79]: ثانية
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - heading "المكان والخريطة" [level=2] [ref=e82]
+        - paragraph [ref=e83]: يسعدنا حضوركم في 100 Photo Location، ويمكنكم فتح الاتجاهات مباشرة من الزر أسفل الخريطة.
+      - iframe [ref=e85]:
+        
+      - link "افتح الموقع على الخريطة" [ref=e86] [cursor=pointer]:
+        - /url: https://www.google.com/maps/search/?api=1&query=29.317423286136254,30.864182700089863
+        - img [ref=e87]
+        - text: افتح الموقع على الخريطة
+    - paragraph [ref=e91]:
+      - text: اللهم بارك لهما
+      - text: وبارك عليهما
+      - text: واجمع بينهما في خير
+  - generic [ref=e92]:
+    - paragraph [ref=e93]: محمود وندي
+    - paragraph [ref=e94]: 28 يونيو 2026

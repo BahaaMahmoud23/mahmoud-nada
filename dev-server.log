@@ -1,0 +1,14 @@
+
+> kotb-ketab-invitation@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.19
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 4.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 6s (1356 modules)
+ GET /?real-envelope=2 200 in 16726ms
+ GET /?real-envelope=top3 200 in 315ms

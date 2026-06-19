@@ -1,0 +1,89 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - region "دعوة كتب كتاب محمود وندي" [ref=e3]:
+      - button "افتح الدعوة" [ref=e13] [cursor=pointer]
+      - generic [ref=e14]:
+        - paragraph [ref=e15]: بسم الله الرحمن الرحيم
+        - paragraph [ref=e16]: محمود
+        - paragraph [ref=e17]: و
+        - paragraph [ref=e18]: ندي
+        - paragraph [ref=e19]: يتشرفان بدعوتكم لحضور
+        - paragraph [ref=e20]: كتب كتابهما
+        - paragraph [ref=e21]: 28 . 06 . 2026
+        - paragraph [ref=e22]: الساعة التاسعة مساءً
+    - generic [ref=e23]:
+      - generic [ref=e26]:
+        - paragraph [ref=e27]: بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ
+        - paragraph [ref=e28]: ﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾
+        - paragraph [ref=e30]:
+          - text: بكل الحب والسرور
+          - text: نتشرف بدعوتكم لمشاركتنا أجمل لحظاتنا
+          - text: وحضور كتب كتاب
+        - paragraph [ref=e31]:
+          - text: محمود
+          - text: و
+          - text: ندي
+        - paragraph [ref=e32]:
+          - text: وذلك يوم الأحد
+          - text: 28 يونيو 2026
+          - text: في تمام الساعة التاسعة مساءً
+          - text: بقاعة
+          - text: 100 Photo Location
+        - paragraph [ref=e33]:
+          - text: حضوركم يسعدنا
+          - text: ويزيد فرحتنا بهجة
+      - generic [ref=e35]:
+        - heading "تفاصيل كتب الكتاب" [level=2] [ref=e36]
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - img [ref=e40]
+            - generic [ref=e42]:
+              - paragraph [ref=e43]: اليوم والتاريخ
+              - paragraph [ref=e44]: الأحد 28 يونيو 2026
+          - generic [ref=e45]:
+            - img [ref=e47]
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: الموعد
+              - paragraph [ref=e52]: الساعة التاسعة مساءً
+          - generic [ref=e53]:
+            - img [ref=e55]
+            - generic [ref=e58]:
+              - paragraph [ref=e59]: المكان
+              - paragraph [ref=e60]: 100 Photo Location
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: باقي على الموعد
+          - heading "عد تنازلي للفرحة" [level=2] [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - paragraph [ref=e68]: "09"
+            - paragraph [ref=e69]: يوم
+          - generic [ref=e70]:
+            - paragraph [ref=e71]: "06"
+            - paragraph [ref=e72]: ساعة
+          - generic [ref=e73]:
+            - paragraph [ref=e74]: "47"
+            - paragraph [ref=e75]: دقيقة
+          - generic [ref=e76]:
+            - paragraph [ref=e77]: "12"
+            - paragraph [ref=e78]: ثانية
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - heading "المكان والخريطة" [level=2] [ref=e82]
+          - paragraph [ref=e83]: يسعدنا حضوركم في 100 Photo Location، ويمكنكم فتح الاتجاهات مباشرة من الزر أسفل الخريطة.
+        - iframe [ref=e85]:
+          
+        - link "افتح الموقع على الخريطة" [ref=e86] [cursor=pointer]:
+          - /url: https://www.google.com/maps/search/?api=1&query=29.317423286136254,30.864182700089863
+          - img [ref=e87]
+          - text: افتح الموقع على الخريطة
+      - paragraph [ref=e92]:
+        - text: اللهم بارك لهما
+        - text: وبارك عليهما
+        - text: واجمع بينهما في خير
+    - generic [ref=e93]:
+      - paragraph [ref=e94]: محمود وندي
+      - paragraph [ref=e95]: 28 يونيو 2026
+  - button "Open Next.js Dev Tools" [ref=e101] [cursor=pointer]:
+    - img [ref=e102]
+  - alert [ref=e105]
